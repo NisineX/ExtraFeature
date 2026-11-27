@@ -1,0 +1,9 @@
+{
+  "name": "No Available",
+  "short_name": "No Available",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ff4f9a",
+  "theme_color": "#ff4f9a"
+}
